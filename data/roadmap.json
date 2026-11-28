@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-21T15:50:39.145Z",
+  "updated": "2026-11-28T16:31:38.953Z",
   "window": {
-    "start": "2026-05-21T15:50:39.145Z",
-    "end": "2027-05-21T15:50:39.145Z"
+    "start": "2026-05-28T16:31:38.953Z",
+    "end": "2027-05-28T16:31:38.953Z"
   },
   "newsWindow": {
-    "start": "2026-08-21T15:50:39.145Z",
-    "end": "2026-11-21T15:50:39.145Z"
+    "start": "2026-08-28T16:31:38.953Z",
+    "end": "2026-11-28T16:31:38.953Z"
   },
   "counts": {
-    "total": 408,
-    "inDevelopment": 203,
+    "total": 410,
+    "inDevelopment": 202,
     "rollingOut": 43,
-    "launched": 158,
-    "cancelled": 4,
+    "launched": 160,
+    "cancelled": 5,
     "securityCompliance": 28
   },
   "items": [
@@ -3327,7 +3327,7 @@
       "description": "Edit with Copilot makes it easier to edit and transform your Excel workbooks on your phone using natural language. Copilot can continue working on your task even when you move away from the app, so you can come back when the work is ready. Chat mode also remains available when you want to ask questions and get insights without making changes to your workbook.",
       "status": "Launched",
       "created": "2026-10-26T23:15:50",
-      "modified": "2026-11-06T23:04:41",
+      "modified": "2026-11-26T00:16:54",
       "ga": "October CY2026",
       "gaDate": "2026-10-01T00:00:00.000Z",
       "products": [
@@ -3967,9 +3967,9 @@
       "id": "570647",
       "title": "SharePoint: Changes to the FAQ web part authoring experience",
       "description": "The SharePoint FAQ web part will provide a standard, non-AI experience for manually creating, editing, and managing FAQs. The AI-assisted FAQ creation and import will move to the Copilot in SharePoint authoring experience, where authors can use natural-language prompts and selected grounding sources to generate FAQ content that is saved to the compatible FAQ web part. Existing FAQ web parts and their content will continue to render without migration.",
-      "status": "Rolling out",
+      "status": "Launched",
       "created": "2026-09-09T22:36:54",
-      "modified": "2026-10-27T23:05:02",
+      "modified": "2026-11-24T00:13:11",
       "ga": "October CY2026",
       "gaDate": "2026-10-01T00:00:00.000Z",
       "products": [
@@ -4526,6 +4526,29 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=489822"
     },
     {
+      "id": "580889",
+      "title": "Microsoft Copilot (Microsoft 365): The more you use Copilot in Office the better it gets",
+      "description": "Copilot in Word, Excel, PowerPoint, and Workspaces across Copilot App and OneNote will use memory to learn your work patterns and personalize responses. With memory, Copilot can offer more relevant suggestions, hold the pen in a way that represents you, and adapt to your preferences over time",
+      "status": "In development",
+      "created": "2026-11-24T00:13:11",
+      "modified": "2026-11-24T00:13:11",
+      "ga": "November CY2026",
+      "gaDate": "2026-11-01T00:00:00.000Z",
+      "products": [
+        "Excel",
+        "Microsoft 365",
+        "OneNote",
+        "PowerPoint",
+        "Word",
+        "Microsoft Copilot (Microsoft 365)",
+        "Work IQ"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580889"
+    },
+    {
       "id": "580866",
       "title": "Microsoft Copilot Studio: Run Python code as a step in workflows",
       "description": "The new Code node lets makers run Python as a step in a workflow for logic that expressions and connectors can't handle.\n\nData transforms, calculations, regex, and advanced parsing.\nFile conversion and parsing (for example PDF → text, CSV, XML).\nGenerate the code from natural language with AI, or write and edit it by hand.",
@@ -4879,9 +4902,9 @@
       "id": "573698",
       "title": "Outlook: Copilot Chat available in shared and delegate mailboxes",
       "description": "Shared mailbox users and delegates with read and manage (full access) and/or mail folder-level permission will now be able to access Copilot Chat directly from their shared and delegate mailboxes in classic Outlook, when added as a resource.",
-      "status": "In development",
+      "status": "Rolling out",
       "created": "2026-10-13T23:01:05",
-      "modified": "2026-10-13T23:01:05",
+      "modified": "2026-11-26T00:16:54",
       "ga": "November CY2026",
       "gaDate": "2026-11-01T00:00:00.000Z",
       "products": [
@@ -4968,9 +4991,9 @@
       "id": "571888",
       "title": "Power Apps: Model-driven applications in Business Apps in Work IQ  ",
       "description": "Power Apps model-driven apps are now available as Business Apps in Work IQ. They can be accessed through the Work IQ (Preview) tool in Copilot Studio or through a natural-language chat experience powered by Work IQ MCP. In either experience, natural-language prompts let users list and read records or create, update, and delete them. For create and update, Work IQ maps supplied values to the appropriate app fields. Before a change is submitted, the proposed values require explicit user confirmation.",
-      "status": "In development",
+      "status": "Launched",
       "created": "2026-10-12T23:01:05",
-      "modified": "2026-10-12T23:01:05",
+      "modified": "2026-11-26T00:16:54",
       "ga": "November CY2026",
       "gaDate": "2026-11-01T00:00:00.000Z",
       "products": [
@@ -5225,10 +5248,10 @@
     {
       "id": "562996",
       "title": "Microsoft Copilot (Microsoft 365): Copilot memory in Researcher",
-      "description": "Copilot memory within Researcher brings forward relevant context from your past interactions—helping ground insights, personalize outputs, and reduce repetitive setup as you explore complex topics.",
-      "status": "In development",
+      "description": "Copilot memory within Researcher brings forward relevant context from your past interactions—helping ground insights, personalize outputs, and reduce repetitive setup as you explore complex topics. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.",
+      "status": "Cancelled",
       "created": "2026-08-04T22:45:42",
-      "modified": "2026-08-04T22:45:42",
+      "modified": "2026-11-26T00:16:54",
       "ga": "November CY2026",
       "gaDate": "2026-11-01T00:00:00.000Z",
       "products": [
@@ -5397,23 +5420,6 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=562648"
-    },
-    {
-      "id": "561208",
-      "title": "Microsoft Purview: Data Lifecycle Management – Archive SharePoint files under retention",
-      "description": "We are introducing file archiving support in SharePoint Online, utilizing this feature administrators can seamlessly include archiving actions within their existing data retention policies. This means that, in addition to keeping or deleting data, admins can now leverage Purview DLM to archive files according to organizational requirements, ensuring comprehensive governance across all stages of the content lifecycle in SharePoint Online. Retention based file archiving moves inactive content to low-cost storage, lowering costs with no compromise on Compliance, keeping data discoverable and making Copilot results highly relevant.",
-      "status": "In development",
-      "created": "2026-05-05T23:00:02",
-      "modified": "2026-10-12T23:01:05",
-      "ga": "November CY2026",
-      "gaDate": "2026-11-01T00:00:00.000Z",
-      "products": [
-        "Microsoft Purview"
-      ],
-      "securityCompliance": true,
-      "newsLink": null,
-      "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=561208"
     },
     {
       "id": "560700",
@@ -6115,12 +6121,12 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=564804"
     },
     {
-      "id": "562345",
-      "title": "Microsoft Purview: Archive SharePoint files under retention policies ",
-      "description": "With the introduction of file archiving support in SharePoint Online, administrators are looking to seamlessly include archiving actions within their existing data retention policies. This means that, in addition to keeping or deleting data, admins want to now leverage Purview DLM to archive files according to organizational requirements, ensuring comprehensive governance across all stages of the content lifecycle in SPO. Retention based file archiving moves inactive content to low-cost storage, lowering costs with no compromise on Compliance, keeping data discoverable and making Copilot results highly relevant.",
+      "id": "561208",
+      "title": "Microsoft Purview: Data Lifecycle Management – Archive SharePoint files under retention",
+      "description": "We are introducing file archiving support in SharePoint Online, utilizing this feature administrators can seamlessly include archiving actions within their existing data retention policies. This means that, in addition to keeping or deleting data, admins can now leverage Purview DLM to archive files according to organizational requirements, ensuring comprehensive governance across all stages of the content lifecycle in SharePoint Online. Retention based file archiving moves inactive content to low-cost storage, lowering costs with no compromise on Compliance, keeping data discoverable and making Copilot results highly relevant.",
       "status": "In development",
-      "created": "2026-05-18T22:30:51",
-      "modified": "2026-10-19T23:15:15",
+      "created": "2026-05-05T23:00:02",
+      "modified": "2026-11-24T00:13:11",
       "ga": "December CY2026",
       "gaDate": "2026-12-01T00:00:00.000Z",
       "products": [
@@ -6129,7 +6135,7 @@
       "securityCompliance": true,
       "newsLink": null,
       "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=562345"
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=561208"
     },
     {
       "id": "558538",
@@ -6200,6 +6206,23 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=487852"
+    },
+    {
+      "id": "578862",
+      "title": "Microsoft Viva: Access Management for Copilot Analytics",
+      "description": "Admins can now manage who has access to Viva Insights - Copilot Analytics, and what they can do, directly in the product. The new Access Management experience brings role assignment and permissions into one place for Global administrators, AI administrators and Viva Insights administrators, instead of managing access across Viva Feature Access Management (VFAM) settings in the Microsoft 365 admin center and in-product Manager Settings. Admins create access policies that combine a permission set, which defines what users can do, with a partition, which defines the population and datasets users can see. Policies can be assigned to individual users, Microsoft Entra security groups or, for group managers, organizational attributes. Existing role assignments continue to work, and users are automatically moved to system-defined access policies.",
+      "status": "In development",
+      "created": "2026-11-26T00:16:54",
+      "modified": "2026-11-26T00:16:54",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Viva"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=578862"
     },
     {
       "id": "570867",
@@ -6659,6 +6682,23 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=566864"
+    },
+    {
+      "id": "562345",
+      "title": "Microsoft Purview: Archive SharePoint files under retention policies ",
+      "description": "With the introduction of file archiving support in SharePoint Online, administrators are looking to seamlessly include archiving actions within their existing data retention policies. This means that, in addition to keeping or deleting data, admins want to now leverage Purview DLM to archive files according to organizational requirements, ensuring comprehensive governance across all stages of the content lifecycle in SPO. Retention based file archiving moves inactive content to low-cost storage, lowering costs with no compromise on Compliance, keeping data discoverable and making Copilot results highly relevant.",
+      "status": "In development",
+      "created": "2026-05-18T22:30:51",
+      "modified": "2026-11-24T00:13:11",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Purview"
+      ],
+      "securityCompliance": true,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=562345"
     },
     {
       "id": "561036",
