@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-12T23:35:28.391Z",
+  "updated": "2026-12-19T13:45:16.625Z",
   "window": {
-    "start": "2026-06-12T23:35:28.391Z",
-    "end": "2027-06-12T23:35:28.391Z"
+    "start": "2026-06-19T13:45:16.625Z",
+    "end": "2027-06-19T13:45:16.625Z"
   },
   "newsWindow": {
-    "start": "2026-09-12T23:35:28.391Z",
-    "end": "2026-12-12T23:35:28.391Z"
+    "start": "2026-09-19T13:45:16.625Z",
+    "end": "2026-12-19T13:45:16.625Z"
   },
   "counts": {
-    "total": 375,
-    "inDevelopment": 202,
-    "rollingOut": 44,
-    "launched": 126,
-    "cancelled": 3,
-    "securityCompliance": 26
+    "total": 386,
+    "inDevelopment": 208,
+    "rollingOut": 40,
+    "launched": 134,
+    "cancelled": 4,
+    "securityCompliance": 27
   },
   "items": [
     {
@@ -421,10 +421,10 @@
     {
       "id": "559389",
       "title": "Outlook: View, edit & share Copilot Pages with Outlook for Android",
-      "description": "Users can now view, edit and share Copilot Pages with Outlook for Android, making it easier to continue working with Copilot and colleagues while on the go.",
-      "status": "In development",
+      "description": "Users can now view, edit and share Copilot Pages with Outlook for Android, making it easier to continue working with Copilot and colleagues while on the go. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.",
+      "status": "Cancelled",
       "created": "2026-03-26T23:15:28",
-      "modified": "2026-03-26T23:15:28",
+      "modified": "2026-12-17T00:05:11",
       "ga": "July CY2026",
       "gaDate": "2026-07-01T00:00:00.000Z",
       "products": [
@@ -2908,9 +2908,9 @@
       "id": "569208",
       "title": "SharePoint: HTML pages",
       "description": "Create HTML with Copilot in SharePoint or upload your own HTML from another source. Once stored in the pages library, you can render HTML as a page in SharePoint, make additional edits, and share with your audience. HTML gives you new ways to present your content beautifully alongside our existing ASPX pages.",
-      "status": "Rolling out",
+      "status": "Launched",
       "created": "2026-08-11T22:53:53",
-      "modified": "2026-11-11T00:52:46",
+      "modified": "2026-12-18T23:09:14",
       "ga": "October CY2026",
       "gaDate": "2026-10-01T00:00:00.000Z",
       "products": [
@@ -2943,9 +2943,9 @@
       "id": "567886",
       "title": "Planner: AI-generated Status Reports in Planner Agent",
       "description": "AI-powered Status Report in Planner Agent turns your plan data into a polished, stakeholder-ready update in minutes. Just ask Planner Agent for a status report and it pulls your task data and transforms it into a clear narrative covering overall status, progress, risks, and what's next. You can easily customize the report to your needs by specifying the audience, tone, length, and sections you want.",
-      "status": "Rolling out",
+      "status": "Launched",
       "created": "2026-07-28T22:43:45",
-      "modified": "2026-11-06T23:04:41",
+      "modified": "2026-12-15T00:07:57",
       "ga": "October CY2026",
       "gaDate": "2026-10-01T00:00:00.000Z",
       "products": [
@@ -2996,9 +2996,9 @@
       "id": "566701",
       "title": "Microsoft Copilot (Microsoft 365): Edit your document with Copilot in PowerPoint in Government Clouds",
       "description": "Copilot in PowerPoint helps you create, edit, and refine presentations through natural language—right inside your deck. Start a new presentation or build on an existing one by asking Copilot to generate slides, update content, improve layouts, and polish design, all while preserving your formatting, structure, and branding. Copilot can also connect to your brand kit to apply branded templates, insert brand-approved images, and check for brand compliance. Available to Microsoft 365 Copilot (Premium) users.",
-      "status": "Rolling out",
+      "status": "Launched",
       "created": "2026-06-29T23:02:39",
-      "modified": "2026-10-19T23:15:15",
+      "modified": "2026-12-15T00:07:57",
       "ga": "October CY2026",
       "gaDate": "2026-10-01T00:00:00.000Z",
       "products": [
@@ -3014,9 +3014,9 @@
       "id": "561322",
       "title": "Microsoft Copilot (Microsoft 365): Copilot in PowerPoint for Government clouds",
       "description": "Copilot in PowerPoint lets you create, edit, and refine presentations through natural conversation, directly in your presentation. You can start a new presentation or build on an existing one, asking Copilot to generate slides, update content, improve layouts, and polish design—while preserving formatting, structure, and branding. Copilot uses your files, meetings, emails, and more to help shape content and iterate quickly, and it connects to your brand kit so you can apply branded templates, insert brand approved images, and check for brand compliance. Available to Microsoft 365 Copilot–licensed users.",
-      "status": "Rolling out",
+      "status": "Launched",
       "created": "2026-05-13T23:00:44",
-      "modified": "2026-10-19T23:15:15",
+      "modified": "2026-12-15T00:07:57",
       "ga": "October CY2026",
       "gaDate": "2026-10-01T00:00:00.000Z",
       "products": [
@@ -3068,9 +3068,9 @@
       "id": "560318",
       "title": "Microsoft Teams: AI-powered notes for in-person meetings with Facilitator in Teams Rooms on Windows",
       "description": "In addition to capturing real-time notes and meeting outcomes during scheduled or hybrid meetings, the Facilitator agent assists you with notes, decisions and actions for in-person meetings in Teams Rooms on Windows. Simply invite Facilitator with one tap of the room console. Meeting notes appear on the front of room display or touch board, are available via meeting recap when shared, and deleted if no one selected. Rest assured no data remains in the room. Available with Teams Rooms Pro.",
-      "status": "Rolling out",
+      "status": "Launched",
       "created": "2026-04-15T22:45:13",
-      "modified": "2026-10-21T23:02:10",
+      "modified": "2026-12-15T00:07:57",
       "ga": "October CY2026",
       "gaDate": "2026-10-01T00:00:00.000Z",
       "products": [
@@ -3681,23 +3681,6 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573280"
     },
     {
-      "id": "571394",
-      "title": "Microsoft Copilot (Microsoft 365): Use Dataverse Business Skills in Sales Agent",
-      "description": "Business Skills are natural language instructions authored and stored in Microsoft Dataverse that teach Sales Agent how work gets done within a specific organization. Business Skills enable organizations to create natural language instructions for Sales Agent to follow, which represent their business processes, policies, and business knowledge. Business skills can represent common sales workflows such as lead qualification, pipeline reviews, account planning, opportunity scoring, account brief creation, or organization-specific sales methodologies. Sales Agent uses the instructions in Business Skills to deliver responses that align with the customer's business processes and guidance.\nSellers can interact with Sales agent using natural language and receive responses that are guided by their organization's Business Skills, following admin defined sales processes, applying company specific guidance, and surface insights that reflect how the organization operations.\nAdministrators enable the required Dataverse capabilities, create and manage Business skills within Dataverse, and control Business skill access. Business skills can be authored using natural language instructions and associated with the organization's CRM environment.",
-      "status": "In development",
-      "created": "2026-10-02T22:01:21",
-      "modified": "2026-10-02T22:01:21",
-      "ga": "November CY2026",
-      "gaDate": "2026-11-01T00:00:00.000Z",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "securityCompliance": false,
-      "newsLink": null,
-      "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571394"
-    },
-    {
       "id": "570430",
       "title": "Microsoft Copilot Studio: Persistent identity for Copilot Studio Agents",
       "description": "Makers can now give their Copilot Studio agents their own accounts, making it a governed Microsoft 365 identity for shared, collaborative business processes that spans across teams. With its own mailbox, Teams presence &amp; Office access, the agent can collaborate where work happens while admins can control and govern its access, policies and use as its own first-class entity.",
@@ -3964,9 +3947,9 @@
       "id": "519571",
       "title": "Microsoft 365 admin center: Usage reports – Microsoft 365 Copilot Connectors",
       "description": "A new usage report will be available in the Microsoft 365 admin center for Copilot Connectors in Microsoft 365 Copilot, designed to give organizations a detailed view of how connectors are being used within Microsoft 365 Copilot. This report provides insights into overall connector activity, and connector powered response patterns over time, along with detailed user-level connectors adoption data. With these analytics, admins can monitor adoption, identify usage patterns, and optimize Copilot experiences to drive greater value across their organization. #copilotcontrolsystem",
-      "status": "Rolling out",
+      "status": "Launched",
       "created": "2025-10-27T23:15:26",
-      "modified": "2026-11-05T00:00:11",
+      "modified": "2026-12-18T23:09:58",
       "ga": "November CY2026",
       "gaDate": "2026-11-01T00:00:00.000Z",
       "products": [
@@ -4033,22 +4016,21 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=422323"
     },
     {
-      "id": "579901",
-      "title": "Work IQ: Enterprise profiles in Work IQ",
-      "description": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences.",
+      "id": "579904",
+      "title": "Microsoft Copilot (Microsoft 365): Learning Agent personalization updates",
+      "description": "Learning Agent now personalizes learning for each user. Based on the memory across Teams, chats, emails, meeting transcripts, it provides a personalized homepage and learning experience in the agent.",
       "status": "In development",
-      "created": "2026-12-11T23:02:19",
-      "modified": "2026-12-11T23:02:19",
+      "created": "2026-12-16T00:11:17",
+      "modified": "2026-12-16T00:11:17",
       "ga": "December CY2026",
       "gaDate": "2026-12-01T00:00:00.000Z",
       "products": [
-        "Work IQ",
         "Microsoft Copilot (Microsoft 365)"
       ],
       "securityCompliance": false,
       "newsLink": null,
       "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579901"
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579904"
     },
     {
       "id": "581864",
@@ -4139,9 +4121,9 @@
       "id": "581736",
       "title": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot",
       "description": "Enhanced prompt categories provide a detailed view of Copilot Chat usage by users with a Microsoft 365 Copilot license. Copilot Chat prompts are classified into 13 categories and 41 subcategories, which show how users apply Copilot Chat in their work. The enhanced categories replace the four legacy prompt categories in the Microsoft Copilot Dashboard: \"Ask and find,\" \"Catch up,\" \"Draft and brainstorm\" and \"Other.\"",
-      "status": "In development",
+      "status": "Rolling out",
       "created": "2026-11-30T23:56:15",
-      "modified": "2026-11-30T23:56:15",
+      "modified": "2026-12-16T00:04:06",
       "ga": "December CY2026",
       "gaDate": "2026-12-01T00:00:00.000Z",
       "products": [
@@ -4273,30 +4255,12 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579889"
     },
     {
-      "id": "577548",
-      "title": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience",
-      "description": "Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.",
-      "status": "Launched",
-      "created": "2026-11-17T18:36:41",
-      "modified": "2026-12-09T00:44:05",
-      "ga": "December CY2026",
-      "gaDate": "2026-12-01T00:00:00.000Z",
-      "products": [
-        "Microsoft Viva",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "securityCompliance": false,
-      "newsLink": null,
-      "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577548"
-    },
-    {
       "id": "571887",
       "title": "Microsoft Copilot (Microsoft 365): Copilot Code",
       "description": "Copilot Code is a new AI-powered coding experience in Microsoft Copilot that helps people turn ideas into working software, starting from the work they already do and building through natural language, grounded in their work by Work IQ. Projects can be published as managed apps on Copilot Managed Runtime with IT in control, and can optionally extend when connected to GitHub repositories and pull requests for review and further development.",
-      "status": "In development",
+      "status": "Rolling out",
       "created": "2026-11-17T18:36:41",
-      "modified": "2026-11-17T18:36:41",
+      "modified": "2026-12-16T00:12:30",
       "ga": "December CY2026",
       "gaDate": "2026-12-01T00:00:00.000Z",
       "products": [
@@ -4487,9 +4451,9 @@
       "id": "571400",
       "title": "Microsoft Copilot (Microsoft 365): Chat: Access to UBB models via the model selector",
       "description": "Users will be able to access models that require usage-based billing (UBB) from the model selector in Chat. Tenant admins will need to allocate credits so that users can interact with these models. If users consume their allotted credits, they will be able to request credits from their tenant admins.",
-      "status": "In development",
+      "status": "Launched",
       "created": "2026-10-02T22:01:21",
-      "modified": "2026-11-04T23:59:50",
+      "modified": "2026-12-18T23:08:53",
       "ga": "December CY2026",
       "gaDate": "2026-12-01T00:00:00.000Z",
       "products": [
@@ -4499,6 +4463,23 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571400"
+    },
+    {
+      "id": "571394",
+      "title": "Microsoft Copilot (Microsoft 365): Use Dataverse Business Skills in Sales Agent",
+      "description": "Business Skills are natural language instructions authored and stored in Microsoft Dataverse that teach Sales Agent how work gets done within a specific organization. Business Skills enable organizations to create natural language instructions for Sales Agent to follow, which represent their business processes, policies, and business knowledge. Business skills can represent common sales workflows such as lead qualification, pipeline reviews, account planning, opportunity scoring, account brief creation, or organization-specific sales methodologies. Sales Agent uses the instructions in Business Skills to deliver responses that align with the customer's business processes and guidance.\nSellers can interact with Sales agent using natural language and receive responses that are guided by their organization's Business Skills, following admin defined sales processes, applying company specific guidance, and surface insights that reflect how the organization operations.\nAdministrators enable the required Dataverse capabilities, create and manage Business skills within Dataverse, and control Business skill access. Business skills can be authored using natural language instructions and associated with the organization's CRM environment.",
+      "status": "Launched",
+      "created": "2026-10-02T22:01:21",
+      "modified": "2026-12-16T00:18:55",
+      "ga": "December CY2026",
+      "gaDate": "2026-12-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571394"
     },
     {
       "id": "571886",
@@ -4516,23 +4497,6 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571886"
-    },
-    {
-      "id": "570469",
-      "title": "Microsoft Copilot (Microsoft M365): Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files",
-      "description": "Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files is user's working files — such as scanned contracts in Word, text from tables, text from images — content that was previously difficult to search and find.",
-      "status": "In development",
-      "created": "2026-09-10T23:01:27",
-      "modified": "2026-11-17T00:31:56",
-      "ga": "December CY2026",
-      "gaDate": "2026-12-01T00:00:00.000Z",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "securityCompliance": false,
-      "newsLink": null,
-      "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570469"
     },
     {
       "id": "570440",
@@ -4761,6 +4725,96 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=487852"
     },
     {
+      "id": "583361",
+      "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
+      "description": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time.\nWhen users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task.\nThis update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities.",
+      "status": "In development",
+      "created": "2026-12-18T23:15:16",
+      "modified": "2026-12-18T23:15:16",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Edge",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583361"
+    },
+    {
+      "id": "580466",
+      "title": "Dynamics 365 Finance and Operations cross-app: Access Dynamics 365 ERP apps data in Work IQ",
+      "description": "Using Work IQ, users will be able to use Copilot Chat, Cowork and Agents to retrieve data from the most commonly used finance and operations entities. This will provide governed access to critical ERP data and operations through natural language.",
+      "status": "In development",
+      "created": "2026-12-17T00:01:09",
+      "modified": "2026-12-17T00:01:09",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "Dynamics 365 Finance and Operations cross-app"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580466"
+    },
+    {
+      "id": "582055",
+      "title": "Dynamics 365 Contact Center: Orchestrate conversation distribution with natural language playbooks",
+      "description": "Conversation orchestration in Dynamics 365 Contact Center keeps every conversation actively managed throughout its lifecycle, from initiation through resolution. Instead of applying fixed rules at different stages of a conversation journey, conversation orchestration monitors each conversation as conditions evolve, like wait time increases, fast-filling queues, or service representatives going offline, and responds automatically with the right action. For example, administrators can define the intent using natural-language playbooks as follows: \"If a premium customer waits for more than three minutes and no senior agents are available, increase their priority and offer a callback.\" Conversation orchestration then handles how it's run in real time.\nYou can configure playbooks per scenario through guided templates that keep instructions focused and reliable. Built-in validation catches conflicts before anything goes live, so that you confidently publish changes without needing to test every edge case manually.\nThe key capabilities are as follows:\n\nDynamic priority escalation: In traditional systems, conversation priority is typically set once, at entry, and never revisited. This means a customer who has been waiting for 10 minutes competes for the same expert as another customer who has just arrived, and a conversation that’s transferred mid-journey resets to whatever the new queue's default priority is. Dynamic priority escalation fixes this by continuously re-evaluating priority as the conversation progresses. You define the conditions such as wait time thresholds, queue transfers, customer tier, or other context and conversation orchestration adjusts priority automatically throughout the conversation lifecycle. High-value or long-waiting customers move forward without anyone watching the queue manually.\n\nOverflow handling across multiple conditions: Conversation orchestration supports a broader set of business triggered overflow conditions, allowing organizations to respond intelligently as queue conditions change. Administrators can define actions when a queue is outside operating hours, when all representatives in a queue are signed out or unavailable, when queue wait time exceeds a defined threshold, or when the number of waiting conversations surpasses a specified limit. Depending on the situation, orchestration can automatically offer callbacks, route conversations to alternate queues, expand assignment eligibility, notify supervisors, or deliver contextual customer messages. This ensures customers are never left waiting without a defined path forward. Admins can also configure overflow handling for direct inward dial calls now, when reps are not available or don't accept the calls.\n\nAssign to a previously engaged or preferred representative: Customers often need to repeat information when they are connected to a new representative for every interaction. Conversation orchestration helps maintain continuity by reconnecting customers with previously engaged or preferred representatives whenever possible. Assignment decisions take into account historical interactions, queue membership alignment, representative availability, and workload capacity. For asynchronous conversations, organizations can choose to honor representative presence status and active conversation limits before reconnecting customers, ensuring returning conversations are assigned only when the preferred representative has capacity to engage. When the preferred or previously engaged representative is unavailable, conversations seamlessly fall back to the next best qualified representative. This reduces customer effort, improves resolution efficiency, and delivers a more personalized support experience.\n\nBullseye routing: Finding the right representative often requires balancing expertise with response times. Bullseye routing enables organizations to gradually expand the pool of eligible representatives when a conversation isn't assigned within a defined timeframe. Administrators can define progressive routing rings that begin with the most qualified representatives and then expand to broader groups based on skills, proficiency levels, teams, or other business criteria. This approach maximizes the likelihood of connecting customers with the best-qualified representative while ensuring conversations don't wait indefinitely for a specific resource.\n\n\nThese capabilities are the first in a broad and growing set of orchestration scenarios that conversation orchestration will support across the full conversation lifecycle, spanning overflow management, priority handling, assignment strategies, in-conversation messaging, and escalation. Each new capability builds on the same natural-language playbook foundation, so organizations can adopt new scenarios without rebuilding what they have already configured.",
+      "status": "In development",
+      "created": "2026-12-16T00:03:16",
+      "modified": "2026-12-16T00:03:16",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)",
+        "Dynamics 365 Contact Center"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582055"
+    },
+    {
+      "id": "582729",
+      "title": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive",
+      "description": "Users whose organization has enabled Copilot Credits can choose which AI model Copilot in SharePoint and OneDrive uses, and set how much reasoning effort it applies, from Light to Max. Auto remains the default and is included with Microsoft 365 Copilot; choosing a specific model uses Copilot Credits for that chat. Admins control which model providers are available in their organization.",
+      "status": "In development",
+      "created": "2026-12-15T00:07:57",
+      "modified": "2026-12-15T00:07:57",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "OneDrive",
+        "SharePoint",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582729"
+    },
+    {
+      "id": "579901",
+      "title": "Work IQ: Enterprise profiles in Work IQ",
+      "description": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences.",
+      "status": "In development",
+      "created": "2026-12-11T23:02:19",
+      "modified": "2026-12-17T00:01:35",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "Work IQ",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579901"
+    },
+    {
       "id": "583086",
       "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
       "description": "AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi‑turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.",
@@ -4882,23 +4936,6 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582703"
-    },
-    {
-      "id": "582559",
-      "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
-      "description": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copilot &amp; Cowork DLP policy and choose the \"Restrict Copilot from processing content\" action. Content that has already been classified with matching SITs is excluded from Cowork grounding, even when it is not labeled. This does not change the user's access to the content or its discoverability in search. The condition can be combined with existing sensitivity label conditions.",
-      "status": "In development",
-      "created": "2026-12-04T00:17:04",
-      "modified": "2026-12-04T00:17:04",
-      "ga": "January CY2027",
-      "gaDate": "2027-01-01T00:00:00.000Z",
-      "products": [
-        "Microsoft Purview"
-      ],
-      "securityCompliance": true,
-      "newsLink": null,
-      "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582559"
     },
     {
       "id": "582069",
@@ -5058,6 +5095,24 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579978"
+    },
+    {
+      "id": "577548",
+      "title": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience",
+      "description": "Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.",
+      "status": "In development",
+      "created": "2026-11-17T18:36:41",
+      "modified": "2026-12-14T17:59:32",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Viva",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577548"
     },
     {
       "id": "571885",
@@ -5469,6 +5524,23 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571306"
     },
     {
+      "id": "570469",
+      "title": "Microsoft Copilot (Microsoft M365): Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files",
+      "description": "Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files is user's working files — such as scanned contracts in Word, text from tables, text from images — content that was previously difficult to search and find.",
+      "status": "In development",
+      "created": "2026-09-10T23:01:27",
+      "modified": "2026-12-15T00:07:57",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570469"
+    },
+    {
       "id": "568072",
       "title": "Microsoft Viva: Copilot Dashboard - Targeted Audience Surveys",
       "description": "Targeted Audience Surveys let change leaders launch a Copilot Pulse survey directly from the Copilot Dashboard to all licensed or active users. Audiences update automatically using Insights data and respect existing dashboard filters like organization and job function, with privacy protected through population-level reporting only. Pair adoption metrics with employee sentiment in just a few clicks.",
@@ -5607,21 +5679,58 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=420335"
     },
     {
-      "id": "580459",
-      "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
-      "description": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file content reaches the model, and files containing sensitive information are excluded from external web search. This applies to local uploads, OneDrive and SharePoint files, file links, and cloud attachments, and supports out-of-box and custom SITs. Existing Copilot DLP policy setup in Microsoft Purview is reused, and matches are recorded in audit and Activity Explorer.",
+      "id": "583236",
+      "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
+      "description": "The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime.\nThis change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin center. When it's on:\n\nIf the user launching the app has no license and is not covered by a spending policy for Copilot Managed Runtime, the auto-claim policy will assign them a license.\nUsers covered by a spending policy for Copilot Managed Runtime won't be assigned a license, and their app launches will continue to consume Copilot Credits. A setting to also assign available licenses to these users will be available at release.\nThis change applies only to app launches. Building apps on Copilot Managed Runtime isn't affected.\n\nThe change happens automatically. No admin action is required.",
       "status": "In development",
-      "created": "2026-12-11T23:02:19",
-      "modified": "2026-12-11T23:02:19",
+      "created": "2026-12-18T23:15:16",
+      "modified": "2026-12-18T23:15:16",
       "ga": "February CY2027",
       "gaDate": "2027-02-01T00:00:00.000Z",
       "products": [
-        "Microsoft Purview"
+        "Microsoft Power Platform governance and administration"
       ],
-      "securityCompliance": true,
+      "securityCompliance": false,
       "newsLink": null,
       "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580459"
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583236"
+    },
+    {
+      "id": "583238",
+      "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+      "description": "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue.\nThis feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot.\nBrowsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared.",
+      "status": "In development",
+      "created": "2026-12-17T00:15:34",
+      "modified": "2026-12-17T00:15:34",
+      "ga": "February CY2027",
+      "gaDate": "2027-02-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Edge",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583238"
+    },
+    {
+      "id": "583088",
+      "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+      "description": "AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi‑turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.",
+      "status": "In development",
+      "created": "2026-12-15T00:07:57",
+      "modified": "2026-12-15T00:07:57",
+      "ga": "February CY2027",
+      "gaDate": "2027-02-01T00:00:00.000Z",
+      "products": [
+        "SharePoint",
+        "SharePoint Syntex",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583088"
     },
     {
       "id": "583087",
@@ -5659,6 +5768,23 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570156"
+    },
+    {
+      "id": "582559",
+      "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
+      "description": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copilot &amp; Cowork DLP policy and choose the \"Restrict Copilot from processing content\" action. Content that has already been classified with matching SITs is excluded from Cowork grounding, even when it is not labeled. This does not change the user's access to the content or its discoverability in search. The condition can be combined with existing sensitivity label conditions.",
+      "status": "In development",
+      "created": "2026-12-04T00:17:04",
+      "modified": "2026-12-16T00:03:07",
+      "ga": "February CY2027",
+      "gaDate": "2027-02-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Purview"
+      ],
+      "securityCompliance": true,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582559"
     },
     {
       "id": "579976",
@@ -5943,6 +6069,41 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=506749"
     },
     {
+      "id": "581894",
+      "title": "Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account ",
+      "description": "Organizations can securely deploy AI agents to access and interact with Dataverse data by using enterprise‑managed Microsoft Entra agent identities. This feature enables Entra agent applications  to be provisioned as Dataverse agent application users with dedicated, least‑privileged security roles based on their intended capabilities. This feature ensures agents have only the access required to perform tasks autonomously or on behalf of users.\nBy using identity‑based role assignment and full auditing of agent‑driven actions, organizations can enforce security and compliance policies across both human users and AI agents while maintaining traceability of data access and changes within Dataverse environments.",
+      "status": "Launched",
+      "created": "2026-12-16T00:03:35",
+      "modified": "2026-12-16T00:03:35",
+      "ga": "March CY2027",
+      "gaDate": "2027-03-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)",
+        "Microsoft Dataverse"
+      ],
+      "securityCompliance": true,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581894"
+    },
+    {
+      "id": "580459",
+      "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
+      "description": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file content reaches the model, and files containing sensitive information are excluded from external web search. This applies to local uploads, OneDrive and SharePoint files, file links, and cloud attachments, and supports out-of-box and custom SITs. Existing Copilot DLP policy setup in Microsoft Purview is reused, and matches are recorded in audit and Activity Explorer.",
+      "status": "In development",
+      "created": "2026-12-11T23:02:19",
+      "modified": "2026-12-16T00:09:13",
+      "ga": "March CY2027",
+      "gaDate": "2027-03-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Purview"
+      ],
+      "securityCompliance": true,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580459"
+    },
+    {
       "id": "582978",
       "title": "Microsoft Edge: Skills Recorder",
       "description": "Teach Copilot Cowork a repeatable browser workflow by demonstrating it in Microsoft Edge. Skills Recorder turns your actions into a reusable personal skill that you can review, save, and ask Cowork to run later.",
@@ -6171,6 +6332,26 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=472030"
+    },
+    {
+      "id": "583100",
+      "title": "Microsoft Agent 365: FinOps - Agent value metrics",
+      "description": "Admins can view AI value and task completion rate metrics for agents in the Microsoft 365 admin center. The metrics appear in the agent registry and in a new Cost tab in agent details, allowing admins to compare what an agent costs with the work it completes.",
+      "status": "In development",
+      "created": "2026-12-16T00:25:33",
+      "modified": "2026-12-16T00:25:33",
+      "ga": "April CY2027",
+      "gaDate": "2027-04-01T00:00:00.000Z",
+      "products": [
+        "Microsoft 365 admin center",
+        "Microsoft Copilot (Microsoft 365)",
+        "Microsoft Copilot Studio",
+        "Microsoft Agent 365"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583100"
     },
     {
       "id": "581898",
@@ -6415,6 +6596,23 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=493752"
+    },
+    {
+      "id": "579900",
+      "title": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent",
+      "description": "Sellers can keep CRM up to date while working in Sales Agent. Using natural-language requests, they can create new CRM records, update existing information, and delete records that are no longer needed, without switching away from the conversation to maintain data in a separate application. This helps sellers capture new information and reflect changes as their customer relationships and deals progress.\nPublic preview is planned for mid-December 2026 for Dynamics 365 Sales customers. Record creation, updates, and deletion are off by default and must be explicitly enabled by an administrator for the environment. Actions respect the seller's existing CRM permissions.",
+      "status": "In development",
+      "created": "2026-12-15T00:07:57",
+      "modified": "2026-12-15T00:07:57",
+      "ga": "June CY2027",
+      "gaDate": "2027-06-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579900"
     },
     {
       "id": "582697",
