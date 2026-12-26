@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-19T13:45:16.625Z",
+  "updated": "2026-12-26T14:36:53.946Z",
   "window": {
-    "start": "2026-06-19T13:45:16.625Z",
-    "end": "2027-06-19T13:45:16.625Z"
+    "start": "2026-06-26T14:36:53.946Z",
+    "end": "2027-06-26T14:36:53.946Z"
   },
   "newsWindow": {
-    "start": "2026-09-19T13:45:16.625Z",
-    "end": "2026-12-19T13:45:16.625Z"
+    "start": "2026-09-26T14:36:53.946Z",
+    "end": "2026-12-26T14:36:53.946Z"
   },
   "counts": {
-    "total": 386,
-    "inDevelopment": 208,
-    "rollingOut": 40,
+    "total": 384,
+    "inDevelopment": 211,
+    "rollingOut": 39,
     "launched": 134,
-    "cancelled": 4,
+    "cancelled": 0,
     "securityCompliance": 27
   },
   "items": [
@@ -417,23 +417,6 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=559989"
-    },
-    {
-      "id": "559389",
-      "title": "Outlook: View, edit & share Copilot Pages with Outlook for Android",
-      "description": "Users can now view, edit and share Copilot Pages with Outlook for Android, making it easier to continue working with Copilot and colleagues while on the go. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.",
-      "status": "Cancelled",
-      "created": "2026-03-26T23:15:28",
-      "modified": "2026-12-17T00:05:11",
-      "ga": "July CY2026",
-      "gaDate": "2026-07-01T00:00:00.000Z",
-      "products": [
-        "Outlook"
-      ],
-      "securityCompliance": false,
-      "newsLink": null,
-      "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=559389"
     },
     {
       "id": "555882",
@@ -2540,23 +2523,6 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573363"
     },
     {
-      "id": "573362",
-      "title": "Dynamics 365 Business Central: Copilot and agents - Enable Microsoft Copilot chat experience",
-      "description": "The updated Microsoft Copilot chat experience introduces a modern, consistent, and intuitive interface that aligns Business Central with the broader Microsoft Copilot ecosystem. The enhancement modernizes the chat panel, streamlines navigation, and improves user workflows by adopting familiar interaction patterns from Microsoft Copilot.\nThis update benefits users who regularly interact with Copilot to accelerate daily tasks - especially operations managers, accountants, sales representatives, and administrators who rely on conversational assistance to navigate and analyse data. It also provides a more predictable experience across Microsoft 365 applications, reducing onboarding time and helping organizations adopt AI capabilities more systematically.\nBusiness Value:\nThe updated Copilot chat experience provides a familiar and consistent AI experience across Business Central and Microsoft applications. You get started faster, switch more easily between applications, and interact with AI more confidently, helping improve productivity and accelerate adoption.",
-      "status": "Launched",
-      "created": "2026-09-30T23:31:03",
-      "modified": "2026-09-30T23:31:03",
-      "ga": "October CY2026",
-      "gaDate": "2026-10-01T00:00:00.000Z",
-      "products": [
-        "Dynamics 365 Business Central"
-      ],
-      "securityCompliance": false,
-      "newsLink": null,
-      "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573362"
-    },
-    {
       "id": "573312",
       "title": "Dynamics 365 Business Central: Copilot and agents - Run data queries with MCP Server",
       "description": "Use new MCP tools to define, validate, and run custom data queries. Your MCP application can then query data for which no existing APIs exist.",
@@ -3098,23 +3064,6 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=559613"
-    },
-    {
-      "id": "559106",
-      "title": "Microsoft Purview: Data Loss Prevention - DLP Policy Change Insights with Security Copilot",
-      "description": "Introduce an AI-powered capability leveraging Microsoft Security Copilot to automatically generate natural language explanations of changes made to DLP policies after each update within Microsoft Purview. This feature will analyze policy version deltas (pre-update vs. post-update) and produce a structured, human-readable summary that clearly explains: What changed Where the change occurred (rule, condition, action, location, etc.) The impact of the change The potential enforcement implications The goal is to eliminate manual policy diff analysis, reduce configuration ambiguity, and improve governance transparency for compliance and security administrators. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.",
-      "status": "Cancelled",
-      "created": "2026-03-31T23:15:47",
-      "modified": "2026-12-11T00:13:55",
-      "ga": "October CY2026",
-      "gaDate": "2026-10-01T00:00:00.000Z",
-      "products": [
-        "Microsoft Purview"
-      ],
-      "securityCompliance": true,
-      "newsLink": null,
-      "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=559106"
     },
     {
       "id": "558286",
@@ -3664,23 +3613,6 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=574106"
     },
     {
-      "id": "573280",
-      "title": "Outlook: Draft, edit and format emails conversationally with Copilot in Outlook",
-      "description": "In Outlook, Copilot now works side by side with users to draft, refine, and format emails conversationally, powered by the same agentic capabilities available in Word, Excel, and PowerPoint.",
-      "status": "In development",
-      "created": "2026-10-02T22:01:21",
-      "modified": "2026-10-02T22:01:21",
-      "ga": "November CY2026",
-      "gaDate": "2026-11-01T00:00:00.000Z",
-      "products": [
-        "Outlook"
-      ],
-      "securityCompliance": false,
-      "newsLink": null,
-      "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573280"
-    },
-    {
       "id": "570430",
       "title": "Microsoft Copilot Studio: Persistent identity for Copilot Studio Agents",
       "description": "Makers can now give their Copilot Studio agents their own accounts, making it a governed Microsoft 365 identity for shared, collaborative business processes that spans across teams. With its own mailbox, Teams presence &amp; Office access, the agent can collaborate where work happens while admins can control and govern its access, policies and use as its own first-class entity.",
@@ -3924,24 +3856,6 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=560700"
-    },
-    {
-      "id": "560538",
-      "title": "Microsoft Viva: Copilot Analytics - Export metrics from Agent Dashboard",
-      "description": "Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed.\n#copilotcontrolsystem Updated December 11, 2026: We have decided not to move forward with General Availability at this time. We apologize for any inconvenience.",
-      "status": "Cancelled",
-      "created": "2026-04-21T23:00:01",
-      "modified": "2026-12-11T23:02:19",
-      "ga": "November CY2026",
-      "gaDate": "2026-11-01T00:00:00.000Z",
-      "products": [
-        "Microsoft Viva",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "securityCompliance": false,
-      "newsLink": null,
-      "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=560538"
     },
     {
       "id": "519571",
@@ -4311,9 +4225,9 @@
       "id": "578859",
       "title": "Microsoft Teams: Copilot in the Queues app on Mobile",
       "description": "Agents and supervisors can use Copilot in the Queues app on Mobile to quickly understand and follow up on customer conversations. From shared call history, users can ask questions about a past call and use Copilot to surface relevant information and insights from the conversation, helping them get up to speed and take the next step without having to review the entire call",
-      "status": "Rolling out",
+      "status": "Launched",
       "created": "2026-11-04T00:02:09",
-      "modified": "2026-12-08T00:18:46",
+      "modified": "2026-12-23T00:12:27",
       "ga": "December CY2026",
       "gaDate": "2026-12-01T00:00:00.000Z",
       "products": [
@@ -4725,6 +4639,57 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=487852"
     },
     {
+      "id": "583886",
+      "title": "SharePoint: AI-powered workflows",
+      "description": "Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes.\nAI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules. For example, when a new document is uploaded to a SharePoint library, a workflow can review it against business requirements, identify potential issues, and notify the appropriate people. AI steps in workflows consume Copilot Credits.",
+      "status": "In development",
+      "created": "2026-12-23T00:15:15",
+      "modified": "2026-12-23T00:15:15",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "SharePoint"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583886"
+    },
+    {
+      "id": "583635",
+      "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+      "description": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork.\nThis integration helps protect sensitive AI interactions by:\n\nPreventing the use of labeled knowledge sources\nBlocking prompts that contain supported sensitive information types\nRestricting sensitive prompts from being sent to Bing for web search",
+      "status": "In development",
+      "created": "2026-12-23T00:15:15",
+      "modified": "2026-12-23T00:15:15",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Purview"
+      ],
+      "securityCompliance": true,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583635"
+    },
+    {
+      "id": "583099",
+      "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+      "description": "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data.",
+      "status": "In development",
+      "created": "2026-12-22T00:03:26",
+      "modified": "2026-12-22T00:03:26",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583099"
+    },
+    {
       "id": "583361",
       "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
       "description": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time.\nWhen users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task.\nThis update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities.",
@@ -5133,24 +5098,6 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571885"
     },
     {
-      "id": "566523",
-      "title": "Microsoft Teams: Facilitator follow-up mode",
-      "description": "Chat naturally with Facilitator without tagging it each time.",
-      "status": "In development",
-      "created": "2026-11-06T23:04:41",
-      "modified": "2026-11-20T23:20:27",
-      "ga": "January CY2027",
-      "gaDate": "2027-01-01T00:00:00.000Z",
-      "products": [
-        "Microsoft Teams",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "securityCompliance": false,
-      "newsLink": null,
-      "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=566523"
-    },
-    {
       "id": "577884",
       "title": "Dynamics 365 Supply Chain Management: Reimagine creation Phase In/Out rules to make it easier for users to enter in large volumes ",
       "description": "Reimagine creation Phase In/Out rules.\n\nAllow users to pre-select Tables and Fields at Group level that will be populated on every rules.\nIf a Table key field like Product ID is included in the rules, then auto fill related fields with values like Product Name, Product Group etc.\nSupport for Phase In a new Product with out pointing to and old Product.\nSupport Delete of a Dimension or Dimension combination so it no longer appear in timeseries\nInvestigate if rules can be created via Copilot - Cowork",
@@ -5469,6 +5416,23 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=561040"
+    },
+    {
+      "id": "573362",
+      "title": "Dynamics 365 Business Central: Copilot and agents - Enable Microsoft Copilot chat experience",
+      "description": "The updated Microsoft Copilot chat experience introduces a modern, consistent, and intuitive interface that aligns Business Central with the broader Microsoft Copilot ecosystem. The enhancement modernizes the chat panel, streamlines navigation, and improves user workflows by adopting familiar interaction patterns from Microsoft Copilot.\nThis update benefits users who regularly interact with Copilot to accelerate daily tasks - especially operations managers, accountants, sales representatives, and administrators who rely on conversational assistance to navigate and analyse data. It also provides a more predictable experience across Microsoft 365 applications, reducing onboarding time and helping organizations adopt AI capabilities more systematically.\nBusiness Value:\nThe updated Copilot chat experience provides a familiar and consistent AI experience across Business Central and Microsoft applications. You get started faster, switch more easily between applications, and interact with AI more confidently, helping improve productivity and accelerate adoption.  This item was incorrectly updated to \"Launched\" and is being rolled back to \"In Development\" with a corrected release date.  We apologize for the inconvenience.",
+      "status": "In development",
+      "created": "2026-09-30T23:31:03",
+      "modified": "2026-12-23T17:53:21",
+      "ga": "January CY2027",
+      "gaDate": "2027-01-01T00:00:00.000Z",
+      "products": [
+        "Dynamics 365 Business Central"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573362"
     },
     {
       "id": "570853",
@@ -6051,24 +6015,6 @@
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=523223"
     },
     {
-      "id": "506749",
-      "title": "Microsoft Viva: Copilot Analytics - Agent Dashboard.",
-      "description": "Viva Insights is creating an Agent Dashboard, designed to be a central place for leaders, delegates and analysts to understand how your organization is adopting agents. #copilotcontrolsystem Updated December 11, 2026: We have decided not to move forward with General Availability at this time. We apologize for any inconvenience.",
-      "status": "Cancelled",
-      "created": "2025-10-01T23:01:01",
-      "modified": "2026-12-11T23:02:19",
-      "ga": "February CY2027",
-      "gaDate": "2027-02-01T00:00:00.000Z",
-      "products": [
-        "Microsoft Viva",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "securityCompliance": false,
-      "newsLink": null,
-      "newsTitle": null,
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=506749"
-    },
-    {
       "id": "581894",
       "title": "Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account ",
       "description": "Organizations can securely deploy AI agents to access and interact with Dataverse data by using enterprise‑managed Microsoft Entra agent identities. This feature enables Entra agent applications  to be provisioned as Dataverse agent application users with dedicated, least‑privileged security roles based on their intended capabilities. This feature ensures agents have only the access required to perform tasks autonomously or on behalf of users.\nBy using identity‑based role assignment and full auditing of agent‑driven actions, organizations can enforce security and compliance policies across both human users and AI agents while maintaining traceability of data access and changes within Dataverse environments.",
@@ -6403,6 +6349,24 @@
       "newsLink": null,
       "newsTitle": null,
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579980"
+    },
+    {
+      "id": "566523",
+      "title": "Microsoft Teams: Facilitator follow-up mode",
+      "description": "Chat naturally with Facilitator without tagging it each time.",
+      "status": "In development",
+      "created": "2026-11-06T23:04:41",
+      "modified": "2026-12-22T00:09:31",
+      "ga": "April CY2027",
+      "gaDate": "2027-04-01T00:00:00.000Z",
+      "products": [
+        "Microsoft Teams",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "securityCompliance": false,
+      "newsLink": null,
+      "newsTitle": null,
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=566523"
     },
     {
       "id": "578068",
